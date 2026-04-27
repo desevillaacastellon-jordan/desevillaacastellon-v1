@@ -1,0 +1,212 @@
+.sectionHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 48px;
+  flex-wrap: wrap;
+}
+
+.sectionHeader > div {
+  margin-bottom: 0;
+}
+
+/* Historia */
+.historiaSection {
+  background: linear-gradient(180deg, #0B0B0B 0%, #0d1015 100%);
+  border-top: 1px solid rgba(180, 154, 99, 0.07);
+}
+
+.historiaGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.historiaText {}
+
+.historiaBody {
+  color: rgba(245, 241, 232, 0.55);
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+
+.timelineWrapper {}
+
+/* Castalia */
+.castaliaSection {
+  border-top: 1px solid rgba(180, 154, 99, 0.07);
+}
+
+.castaliaCard {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 60px;
+  background: linear-gradient(135deg, #0E1A2B 0%, #2B2B2B 100%);
+  border: 1px solid rgba(180, 154, 99, 0.15);
+  border-radius: 12px;
+  padding: 60px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.castaliaCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #B49A63, #D4B97A, #B49A63);
+}
+
+.castaliaContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.castaliaTitle {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  color: #F5F1E8;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #F5F1E8, #B49A63);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.castaliaDesc {
+  font-size: 1.1rem;
+  color: rgba(245, 241, 232, 0.8);
+  line-height: 1.6;
+  font-style: italic;
+}
+
+.castaliaSubDesc {
+  font-size: 0.875rem;
+  color: rgba(245, 241, 232, 0.45);
+  line-height: 1.7;
+}
+
+.castaliaVisual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.castaliaNumber {
+  font-size: 5rem;
+  line-height: 1;
+  filter: drop-shadow(0 0 20px rgba(180, 154, 99, 0.3));
+}
+
+.castaliaTag {
+  display: inline-block;
+  padding: 6px 14px;
+  border: 1px solid rgba(180, 154, 99, 0.2);
+  border-radius: 2px;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(180, 154, 99, 0.7);
+}
+
+/* Desde Sevilla */
+.desde {
+  background: #0B0B0B;
+}
+
+.desdeInner {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.desdeQuote {
+  position: relative;
+  padding: 40px 30px;
+  border: 1px solid rgba(180, 154, 99, 0.15);
+  border-radius: 8px;
+  background: rgba(180, 154, 99, 0.04);
+}
+
+.desdeQuoteChar {
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 6rem;
+  color: rgba(180, 154, 99, 0.15);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.desdeQuote blockquote {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #B49A63;
+  line-height: 1.6;
+  position: relative;
+  z-index: 1;
+}
+
+.desdeText p {
+  color: rgba(245, 241, 232, 0.6);
+  line-height: 1.75;
+  font-size: 0.95rem;
+}
+
+/* Archivo Visual */
+.archivoGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.archivoItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.archivoIcon {
+  font-size: 2rem;
+  opacity: 0.25;
+  z-index: 1;
+}
+
+.archivoLabel {
+  font-size: 0.72rem;
+  color: rgba(245, 241, 232, 0.3);
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+.archivoCta {
+  display: flex;
+  justify-content: center;
+}
+
+/* Noticia section */
+.noticiasSection {}
+
+@media (max-width: 1024px) {
+  .historiaGrid { grid-template-columns: 1fr; gap: 48px; }
+  .castaliaCard { grid-template-columns: 1fr; }
+  .castaliaVisual { flex-direction: row; justify-content: flex-start; }
+  .desdeInner { grid-template-columns: 1fr; gap: 40px; }
+  .archivoGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .sectionHeader { flex-direction: column; align-items: flex-start; }
+  .castaliaCard { padding: 32px 24px; }
+  .archivoGrid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+}

@@ -1,0 +1,79 @@
+.page {
+  padding-top: 72px;
+}
+
+.pageHeader {
+  padding: 80px 0 48px;
+  background: linear-gradient(180deg, #0d1015 0%, #0B0B0B 100%);
+  border-bottom: 1px solid rgba(180, 154, 99, 0.1);
+}
+
+.title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #F5F1E8;
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: rgba(245, 241, 232, 0.55);
+  line-height: 1.7;
+  max-width: 560px;
+}
+
+.filters {
+  background: #0f0f0f;
+  border-bottom: 1px solid rgba(180, 154, 99, 0.07);
+  position: sticky;
+  top: 72px;
+  z-index: 100;
+}
+
+.filterBar {
+  display: flex;
+  gap: 4px;
+  padding: 16px 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.filterBar::-webkit-scrollbar {
+  display: none;
+}
+
+.filterBtn {
+  flex-shrink: 0;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(245, 241, 232, 0.5);
+  background: transparent;
+  border: 1px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.filterBtn:hover {
+  color: #F5F1E8;
+  background: rgba(180, 154, 99, 0.06);
+  border-color: rgba(180, 154, 99, 0.15);
+}
+
+.filterBtn.active {
+  color: #B49A63;
+  background: rgba(180, 154, 99, 0.1);
+  border-color: rgba(180, 154, 99, 0.3);
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: rgba(245, 241, 232, 0.4);
+  font-size: 1rem;
+}

@@ -1,0 +1,137 @@
+.page { padding-top: 72px; }
+
+.pageHeader {
+  padding: 80px 0 60px;
+  background: linear-gradient(180deg, #0d1015 0%, #0B0B0B 100%);
+  border-bottom: 1px solid rgba(180, 154, 99, 0.1);
+}
+
+.title {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #F5F1E8;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: rgba(245, 241, 232, 0.55);
+  line-height: 1.75;
+  max-width: 600px;
+  margin-bottom: 24px;
+}
+
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 16px 20px;
+  background: rgba(180, 154, 99, 0.06);
+  border: 1px solid rgba(180, 154, 99, 0.15);
+  border-radius: 6px;
+  max-width: 560px;
+}
+
+.notice p {
+  font-size: 0.8rem;
+  color: rgba(245, 241, 232, 0.5);
+  line-height: 1.6;
+}
+
+.quickStats {
+  background: #0f0f0f;
+  border-bottom: 1px solid rgba(180, 154, 99, 0.07);
+  padding: 40px 0;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 24px;
+  border: 1px solid rgba(180, 154, 99, 0.1);
+  border-radius: 6px;
+  background: rgba(180, 154, 99, 0.03);
+}
+
+.statValue {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #B49A63;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #F5F1E8;
+}
+
+.statNote {
+  font-size: 0.7rem;
+  color: rgba(245, 241, 232, 0.35);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.timelineSection {}
+
+.timelineGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 48px;
+}
+
+.timelineNote {
+  font-size: 0.8rem;
+  color: rgba(245, 241, 232, 0.35);
+  line-height: 1.7;
+  border-left: 2px solid rgba(180, 154, 99, 0.2);
+  padding-left: 16px;
+  margin-top: 16px;
+  font-style: italic;
+}
+
+.ctaSection { padding: 80px 0; }
+
+.ctaCard {
+  background: linear-gradient(135deg, #0E1A2B 0%, #2B2B2B 100%);
+  border: 1px solid rgba(180, 154, 99, 0.15);
+  border-radius: 12px;
+  padding: 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.ctaCard h2 {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  color: #F5F1E8;
+}
+
+.ctaCard p {
+  font-size: 0.95rem;
+  color: rgba(245, 241, 232, 0.55);
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+@media (max-width: 1024px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+  .timelineGrid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .statsGrid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .ctaCard { padding: 32px 24px; }
+}
