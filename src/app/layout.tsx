@@ -4,6 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://desevillaacastellon.me'),
   title: "De Sevilla a Castellón | Actualidad e historia del CD Castellón",
   description:
     "Proyecto editorial independiente sobre el Club Deportivo Castellón: actualidad, historia, análisis, Castalia y mirada albinegra desde Sevilla.",
